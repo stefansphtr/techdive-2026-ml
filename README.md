@@ -14,3 +14,9 @@ Both notebooks follow the same six steps: collect, preprocess, split, train, eva
 The datasets are **synthetic** (realistic, but made up for the workshop) and are generated inside each notebook.
 
 Slides and the interactive ML lab: https://techdive-2026-ml.libers.workers.dev
+
+## Author and license
+
+Created by **Stefanus Bernard Melki Sedek** ([github.com/stefansphtr](https://github.com/stefansphtr)), © 2026.
+Released under the [MIT License](LICENSE): you may reuse and change these notebooks, as long as you keep the
+copyright notice and the author credit (the "Created by" line under each notebook's title).
