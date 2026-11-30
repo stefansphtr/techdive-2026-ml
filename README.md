@@ -20,3 +20,4 @@ Slides and the interactive ML lab: https://techdive-2026-ml.libers.workers.dev
 Created by **Stefanus Bernard Melki Sedek** ([github.com/stefansphtr](https://github.com/stefansphtr)), © 2026.
 Released under the [MIT License](LICENSE): you may reuse and change these notebooks, as long as you keep the
 copyright notice and the author credit (the "Created by" line under each notebook's title).
+The license does not cover the BNCC logo shown in the notebooks, which belongs to BNCC.
